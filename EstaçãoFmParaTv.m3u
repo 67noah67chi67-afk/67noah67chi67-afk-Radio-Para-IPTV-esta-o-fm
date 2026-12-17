@@ -1,4 +1,5 @@
 
 #EXTM3U
-#EXTINF:-1,Estação Pop
+#EXTINF:-1 tvg-id="estacaopop" tvg-name="Estação Pop" group-title="Rádios",Estação Pop
+#EXTVLCOPT:network-caching=1000
 https://stream1.servidor-at1.cloud/classicfm
